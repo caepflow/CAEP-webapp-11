@@ -1,0 +1,16 @@
+id: 122d7a9b-be0a-4214-848f-6396c07e0257
+type: scenario
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    0b92582f-3fbf-4c27-bd63-1f2f2a610d92:
+      x: 140
+      y: 670.5
+name: NewScenario
+description: Description for NewScenario
+children:
+- id: a0a9d53a-accd-48c7-b920-2d94a84ddb5e
+  type: state
+- id: 3c43d1b8-50f3-42e4-a9d7-fa5a9197dee6
+  type: state

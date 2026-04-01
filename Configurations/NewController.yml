@@ -1,0 +1,18 @@
+id: 293634d6-a13d-4080-8569-9c3c653be1d2
+type: controller
+interactions:
+- targetId: 513890b9-573f-45f8-90eb-8cb839977038
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    dbbb08c8-f08c-4c10-b231-1c5ba0589b44:
+      x: 140.5
+      y: 125.5
+name: NewController
+description: Rest API controller
+children:
+- id: def8624f-d121-437f-b982-edcd7eb4d4f4
+  type: operation

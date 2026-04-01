@@ -1,0 +1,11 @@
+id: c5b9b42e-f137-407c-9933-1d0f75dcee9d
+name: ProjectContext
+type: c4-project
+caepVersion: 6
+description: This is a sample project configuration for C4 model generation.
+children:
+- id: 6b451928-eec9-44ed-84e5-c8016be018c8
+  type: software-system
+- id: 5bd6480c-c4c6-4d5b-97a4-647fb411641e
+  type: person
+tenantId: 5f37364f-201e-47ea-2e89-08dd02619fda
